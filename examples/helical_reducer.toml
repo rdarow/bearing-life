@@ -1,0 +1,25 @@
+# Single-stage helical speed reducer driven by a 4-pole induction motor.
+# Loads come from a free-body diagram of each shaft (gear forces resolved into
+# bearing reactions). All forces in newtons.
+name = "Helical reducer, 7.5 kW, 1750 -> 525 rev/min"
+
+[[ball]]
+label = "Input shaft, motor-side bearing (locating)"
+fr = 950.0              # resultant of the two reaction components
+fa = 480.0              # helix thrust from the pinion, taken here
+life_hours = 25000      # Shigley Table 11-4: 8 h/day service, fully used
+rpm = 1750
+reliability = 0.95
+application_factor = 1.2 # Shigley Table 11-5: precision gearing 1.1-1.3
+min_bore_mm = 25        # shaft seat diameter
+
+[[tapered]]
+label = "Output shaft, direct-mounted pair"
+fr_a = 5200.0
+fr_b = 3100.0
+fae = 2050.0            # gear thrust, toward bearing A
+life_hours = 25000
+rpm = 525
+reliability = 0.98      # for the pair
+application_factor = 1.2
+min_bore_mm = 40

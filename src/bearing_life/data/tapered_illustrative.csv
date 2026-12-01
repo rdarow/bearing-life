@@ -1,0 +1,17 @@
+# ILLUSTRATIVE single-row tapered-roller bearings -- NOT a manufacturer catalog.
+# Sizes follow the ISO 302xx envelope; ratings are approximate ISO dynamic ratings
+# rescaled to a Timken-style rating life of L_R = 90e6 rev (C90 = C1 / 90^0.3).
+# K = radial/thrust rating ratio. Replace with real catalog data before any design decision.
+designation,bore_mm,od_mm,width_mm,C90_kN,K
+TR-25x52,25,52,16.25,8.4,1.60
+TR-30x62,30,62,17.25,11.1,1.60
+TR-35x72,35,72,18.25,14.0,1.60
+TR-40x80,40,80,19.75,16.3,1.60
+TR-45x85,45,85,20.75,17.5,1.45
+TR-50x90,50,90,21.75,19.0,1.45
+TR-55x100,55,100,22.75,23.7,1.48
+TR-60x110,60,110,23.75,26.4,1.48
+TR-65x120,65,120,24.75,31.0,1.48
+TR-70x125,70,125,26.25,34.2,1.43
+TR-75x130,75,130,27.25,36.0,1.43
+TR-80x140,80,140,28.25,41.0,1.43
